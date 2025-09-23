@@ -17,7 +17,7 @@ class DatabaseConfig(BaseModel):
 
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(
-        env_file=".env",
+        env_file=(".env.template", ".env"),
         case_sensitive=False,
         env_file_encoding="utf-8",
         case_nested_delimeter="__",
